@@ -5,6 +5,7 @@
 - **기말고사 수업정리** — 기말 범위는 11/25 · 11/30 · 12/07 세 강의뿐.
   - [11.25 수업정리](수업정리/11.25%20수업정리.md) — PGM 1강: DAG·무방향 모형, 정상화($Z$ 유한성: Gaussian·Ising·Poisson), Hammersley–Clifford, d‑separation, Markov blanket, moralization
   - [11.30 수업정리](수업정리/11.30%20수업정리.md) — PGM 2강: I‑map·faithfulness, Markov equivalence(Verma–Pearl), CPDAG, PC 알고리즘, Meek 규칙, faithfulness 실패와 strong faithfulness
+  - [12.07 수업정리](수업정리/12.07%20수업정리.md) — PGM 3강: 정밀도행렬과 Gaussian 무방향 그래프, 정밀도 MLE, 부분상관 검정·hard thresholding, graphical lasso(ℓ1·볼록성), adaptive lasso/SCAD, sparse+low‑rank, joint glasso, QUIC, ACCORD, Hessian 판정
 - **1\~7장 학습노트** — 강의 PDF 1\~7장(교재 1\~6장) 중간고사 대비 정리. **10/12 개정판(255쪽) 기준.** GitHub이 한 페이지에서 렌더링하는 수식 양에 한도가 있어 4개 파일로 나눴다.
   - [1. 요약 · 1\~2장](정리%20노트/다변량%201-7장%20학습노트%201%20-%20요약·1-2장.md) — 시험 대비 요약, 슬라이드 오타 수정 목록, 개정판에서 바뀐 것, 1\~2장(주성분분석 포함)
   - [2. 3\~4장](정리%20노트/다변량%201-7장%20학습노트%202%20-%203-4장.md) — 랜덤벡터(개정판에서 슬라이드 삭제), 다변량 정규분포
