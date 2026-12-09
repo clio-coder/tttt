@@ -2,7 +2,10 @@
 
 ## 바로가기
 
-- **기말고사 수업정리** — 기말 범위는 11/25 · 11/30 · 12/07 세 강의뿐.
+- **기말고사 대비** — 기말 범위는 11/25 · 11/30 · 12/07 세 강의뿐 (3\~4문항, 계산기 불가, 디퓨전 제외).
+  - [기말 핵심 개념 정리 (PGM 1-3강)](정리%20노트/다변량%20기말%20핵심%20개념%20정리%20(PGM%201-3강).md) — 시험 정보, 강의별 핵심 개념·공식, 틀린 주장 모음, 서술 답안 템플릿
+  - [기말 예상 문제 (PGM 1-3강)](정리%20노트/다변량%20기말%20예상%20문제%20(PGM%201-3강).md) — 슬라이드 연습보다 어려운 12문제 + 풀이 (계산기 없이 풀리게 맞춤)
+- **기말고사 수업정리**
   - [11.25 수업정리](수업정리/11.25%20수업정리.md) — PGM 1강: DAG·무방향 모형, 정상화($Z$ 유한성: Gaussian·Ising·Poisson), Hammersley–Clifford, d‑separation, Markov blanket, moralization
   - [11.30 수업정리](수업정리/11.30%20수업정리.md) — PGM 2강: I‑map·faithfulness, Markov equivalence(Verma–Pearl), CPDAG, PC 알고리즘, Meek 규칙, faithfulness 실패와 strong faithfulness
   - [12.07 수업정리](수업정리/12.07%20수업정리.md) — PGM 3강: 정밀도행렬과 Gaussian 무방향 그래프, 정밀도 MLE, 부분상관 검정·hard thresholding, graphical lasso(ℓ1·볼록성), adaptive lasso/SCAD, sparse+low‑rank, joint glasso, QUIC, ACCORD, Hessian 판정
