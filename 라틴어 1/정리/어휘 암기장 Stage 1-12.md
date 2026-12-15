@@ -1,7 +1,7 @@
-# 어휘 암기장 — Stage 1–12 (기말 범위 전체)
+# 어휘 암기장 — Stage 1–12
 
-> **기말고사(12/16) 어휘 범위 = Vocabulary checklist 1–12 전부** · 명사 63 · 동사 94 · 형용사 32 · 기타 58 = **247단어**
-> 원본: [Stage 1-6](필수%20어휘%20Stage%201-6.md) (교수님 PDF) · [Stage 7-10](필수%20어휘%20Stage%207-10.md) (슬라이드) · [Stage 11-12](필수%20어휘%20Stage%2011-12.md) (Cambridge 공식 목록, 슬라이드 확인 전). 이 파일은 세 원본을 **품사·변화 종류별로 다시 묶은 외우기용**이다. 형태 변화 전체는 원본에 있다.
+> **기말고사(12/16) 어휘 범위 = vocabulary checklist 7–12 (137단어)**: 12/9·12/14 슬라이드 공지 "범위: stage 7-12". 이 파일에서 **Stage 칸이 굵은 7–12 단어**만 시험 범위이고, Stage 1–6 단어는 지문 읽기용 복습이다.
+> 전체: 명사 63 · 동사 95 · 형용사 32 · 기타 57 = 247단어 · 원본: [Stage 1-6](필수%20어휘%20Stage%201-6.md) · [Stage 7-12](필수%20어휘%20Stage%207-12.md) (교수님 checklist PDF와 대조 완료, 뜻도 PDF 기준). 영어로 외우는 고리는 [어휘 연상법](어휘%20연상법%20Stage%201-12.md)
 > 이 파일은 스크립트로 원본에서 자동으로 모았다. 원본을 고치면 다시 만든다.
 
 ## 외우는 법
@@ -34,12 +34,12 @@
 | fēmina, fēminae | f. | 여자 | 5 |
 | puella, puellae | f. | 소녀 | 5 |
 | turba, turbae | f. | 군중 | 5 |
-| porta, portae | f. | 문, 성문 | 8 |
-| silva, silvae | f. | 숲 | 8 |
-| pugna, pugnae | f. | 싸움, 시합 | 11 |
-| terra, terrae | f. | 땅 | 12 |
-| epistula, epistulae | f. | 편지 | 12 |
-| flamma, flammae | f. | 불길, 불꽃 | 12 |
+| porta, portae | f. | 문, 성문 | **8** |
+| silva, silvae | f. | 숲 | **8** |
+| pugna, pugnae | f. | 싸움, 전투 | **11** |
+| terra, terrae | f. | 땅, 대지 | **12** |
+| epistula, epistulae | f. | 편지 | **12** |
+| flamma, flammae | f. | 불꽃, 불길 | **12** |
 
 ### 2변화 (16개) — 주격 -us / -er · 남성
 
@@ -54,13 +54,13 @@
 | dominus, dominī | m. | 주인 | 2 |
 | ānulus, ānulī | m. | 반지 | 4 |
 | lībertus, lībertī | m. | 해방 노예 | 6 |
-| gladius, gladiī | m. | 칼 | 8 |
-| nūntius, nūntiī | m. | 전령, 사자(使者) | 8 |
-| puer, puerī | m. | 소년 | 8 |
-| liber, librī | m. | 책 | 10 |
-| mūrus, mūrī | m. | (바깥) 벽, 성벽 | 11 |
-| vir, virī | m. | 남자, 사내 | 11 |
-| fundus, fundī | m. | 농장 | 12 |
+| gladius, gladiī | m. | 칼 | **8** |
+| nūntius, nūntiī | m. | 전령, 사자(使者) | **8** |
+| puer, puerī | m. | 소년 | **8** |
+| liber, librī | m. | 책 | **10** |
+| mūrus, mūrī | m. | (바깥) 벽, 성벽 | **11** |
+| vir, virī | m. | 남자, 남성 | **11** |
+| fundus, fundī | m. | 농장 | **12** |
 
 ### 2변화 중성 (5개) — 주격 -um · 복수 -a
 
@@ -68,9 +68,9 @@
 | --- | :---: | --- | :---: |
 | vīnum, vīnī | n. | 포도주 | 3 |
 | forum, forī | n. | 포룸, 광장, 시장 | 4 |
-| signum, signī | n. | 신호, 표시; 도장 | 8 |
-| imperium, imperiī | n. | 제국 | 10 |
-| templum, templī | n. | 신전 | 12 |
+| signum, signī | n. | 인장(도장); 신호, 표시 | **8** |
+| imperium, imperiī | n. | 제국; 통치권 | **10** |
+| templum, templī | n. | 신전 | **12** |
 
 ### 3변화 (21개) — 속격 -is에서 어간을 찾는다
 
@@ -86,29 +86,29 @@
 | senex, senis | m./f. | 노인 | 5 |
 | urbs, urbis | f. | 도시 | 5 |
 | fūr, fūris | m. | 도둑 | 6 |
-| leō, leōnis | m. | 사자 | 8 |
-| pēs, pedis | m. | 발 | 8 |
-| sanguis, sanguinis | m. | 피 | 8 |
-| homō, hominis | m. | 사람 | 9 |
-| hospes, hospitis | m. | 손님 | 9 |
-| frāter, frātris | m. | 남자 형제 | 10 |
-| pāx, pācis | f. | 평화 | 10 |
-| uxor, uxōris | f. | 아내 | 10 |
-| cīvis, cīvis | m./f. | 시민 | 11 |
-| senātor, senātōris | m. | 원로원 의원 | 11 |
-| mōns, montis | m. | 산 | 12 |
+| leō, leōnis | m. | 사자 | **8** |
+| pēs, pedis | m. | 발 | **8** |
+| sanguis, sanguinis | m. | 피 | **8** |
+| homō, hominis | m. | 사람, 인간 | **9** |
+| hospes, hospitis | m. | 손님 | **9** |
+| frāter, frātris | m. | 형제, 형, 남동생 | **10** |
+| pāx, pācis | f. | 평화 | **10** |
+| uxor, uxōris | f. | 아내 | **10** |
+| cīvis, cīvis | m./f. | 시민 | **11** |
+| senātor, senātōris | m. | 원로원 의원 | **11** |
+| mōns, montis | m. | 산 | **12** |
 
 ### 4·5변화 (3개) — 변화표는 배우지 않음
 
 | 사전형 | 성 | 뜻 | Stage |
 | --- | :---: | --- | :---: |
 | rēs, reī | f. | 것, 사물, 일 | 6 |
-| diēs, diēī | m. | 날, 하루 | 9 |
-| portus, portūs | m. | 항구 | 10 |
+| diēs, diēī | m. | 날, 하루 | **9** |
+| portus, portūs | m. | 항구 | **10** |
 
 ---
 
-## 2. 동사 (94개)
+## 2. 동사 (95개)
 
 ★ = 외워야 하는 완료형
 
@@ -132,22 +132,22 @@
 | pulsō, pulsāre, pulsāvī | 때리다, 치다 | pulsat | pulsāvit | 6 |
 | superō, superāre, superāvī | 이기다, 극복하다 | superat | superāvit | 6 |
 | vituperō, vituperāre, vituperāvī | 꾸짖다, 비난하다 | vituperat | vituperāvit | 6 |
-| lacrimō, lacrimāre, lacrimāvī | 울다 | lacrimat | lacrimāvit | 7 |
-| nārrō, nārrāre, nārrāvī | 이야기하다 | nārrat | nārrāvit | 7 |
-| necō, necāre, necāvī | 죽이다 | necat | necāvit | 7 |
-| parō, parāre, parāvī | 준비하다 | parat | parāvit | 7 |
-| rogō, rogāre, rogāvī | 묻다 | rogat | rogāvit | 7 |
-| agitō, agitāre, agitāvī | 쫓다, 사냥하다 | agitat | agitāvit | 8 |
-| postulō, postulāre, postulāvī | 요구하다 | postulat | postulāvit | 8 |
-| pugnō, pugnāre, pugnāvī | 싸우다 | pugnat | pugnāvit | 8 |
-| exclāmō, exclāmāre, exclāmāvī | 외치다, 소리치다 | exclāmat | exclāmāvit | 10 |
-| habitō, habitāre, habitāvī | 살다, 거주하다 | habitat | habitāvit | 10 |
-| nūntiō, nūntiāre, nūntiāvī | 알리다, 소식을 전하다 | nūntiat | nūntiāvit | 10 |
-| servō, servāre, servāvī | 구하다, 안전하게 지키다 | servat | servāvit | 10 |
-| invītō, invītāre, invītāvī | 초대하다 | invītat | invītāvit | 11 |
-| verberō, verberāre, verberāvī | 때리다 | verberat | verberāvit | 11 |
+| lacrimō, lacrimāre, lacrimāvī | 울다, 눈물을 흘리다 | lacrimat | lacrimāvit | **7** |
+| nārrō, nārrāre, nārrāvī | 이야기하다, 들려주다 | nārrat | nārrāvit | **7** |
+| necō, necāre, necāvī | 죽이다 | necat | necāvit | **7** |
+| parō, parāre, parāvī | 준비하다 | parat | parāvit | **7** |
+| rogō, rogāre, rogāvī | 묻다 | rogat | rogāvit | **7** |
+| agitō, agitāre, agitāvī | 뒤쫓다, 사냥하다 | agitat | agitāvit | **8** |
+| postulō, postulāre, postulāvī | 요구하다 | postulat | postulāvit | **8** |
+| pugnō, pugnāre, pugnāvī | 싸우다 | pugnat | pugnāvit | **8** |
+| exclāmō, exclāmāre, exclāmāvī | 외치다 | exclāmat | exclāmāvit | **10** |
+| habitō, habitāre, habitāvī | 살다, 거주하다 | habitat | habitāvit | **10** |
+| nūntiō, nūntiāre, nūntiāvī | 알리다, 전하다 | nūntiat | nūntiāvit | **10** |
+| servō, servāre, servāvī | 구하다, 지키다 | servat | servāvit | **10** |
+| invītō, invītāre, invītāvī | 초대하다 | invītat | invītāvit | **11** |
+| verberō, verberāre, verberāvī | 때리다 | verberat | verberāvit | **11** |
 
-### 2활용 (13개)
+### 2활용 (14개)
 
 | 사전형 | 뜻 | 현재 3단 | 완료 3단 | Stage |
 | --- | --- | --- | --- | :---: |
@@ -156,14 +156,15 @@
 | sedeō, sedēre, sēdī | 앉다 | sedet | ★ **sēdit** | 3 |
 | videō, vidēre, vīdī | 보다 | videt | ★ **vīdit** | 3 |
 | habeō, habēre, habuī | 가지다 | habet | habuit | 4 |
-| terreō, terrēre, terruī | 겁주다 | terret | terruit | 7 |
-| maneō, manēre, mānsī | 머무르다 | manet | ★ **mānsit** | 9 |
-| taceō, tacēre, tacuī | 침묵하다, 조용히 있다 | tacet | tacuit | 10 |
-| faveō, favēre, fāvī (+여격) | \~에게 호의를 보이다, 지지하다 | favet | ★ **fāvit** | 11 |
-| placeō, placēre, placuī (+여격) | \~의 마음에 들다 (주로 placet) | placet | placuit | 11 |
-| iaceō, iacēre, iacuī | 놓여 있다, 누워 있다 | iacet | iacuit | 12 |
-| timeō, timēre, timuī | 두려워하다 | timet | timuit | 12 |
-| compleō, complēre, complēvī | 채우다 | complet | complēvit | 12 |
+| terreō, terrēre, terruī | 겁주다, 무섭게 하다 | terret | terruit | **7** |
+| maneō, manēre, mānsī | 머무르다, 남다 | manet | ★ **mānsit** | **9** |
+| taceō, tacēre, tacuī | 침묵하다 | tacet | tacuit | **10** |
+| faveō, favēre, fāvī (+여격) | \~를 지지하다, \~에게 호의를 보이다 | favet | ★ **fāvit** | **11** |
+| placeō, placēre, placuī (+여격) | \~의 마음에 들다 (주로 placet) | placet | placuit | **11** |
+| valeō, valēre, valuī | 건강하다 (valē!: 잘 가!) | valet | valuit | **11** |
+| iaceō, iacēre, iacuī | 누워 있다, 놓여 있다 | iacet | iacuit | **12** |
+| timeō, timēre, timuī | 두려워하다, 무서워하다 | timet | timuit | **12** |
+| compleō, complēre, complēvī | 채우다 | complet | complēvit | **12** |
 
 ### 3활용 (26개)
 
@@ -181,32 +182,32 @@
 | emō, emere, ēmī | 사다 | emit | ★ **ēmit** | 6 |
 | scrībō, scrībere, scrīpsī | 쓰다 | scrībit | ★ **scrīpsit** | 6 |
 | vēndō, vēndere, vēndidī | 팔다 | vēndit | ★ **vēndidit** | 6 |
-| intellegō, intellegere, intellēxī | 이해하다 | intellegit | ★ **intellēxit** | 7 |
-| surgō, surgere, surrēxī | 일어나다 | surgit | ★ **surrēxit** | 7 |
-| cōnsūmō, cōnsūmere, cōnsūmpsī | 먹다 | cōnsūmit | ★ **cōnsūmpsit** | 8 |
-| dūcō, dūcere, dūxī | 이끌다, 데려가다 | dūcit | ★ **dūxit** | 8 |
-| agnōscō, agnōscere, agnōvī | 알아보다 | agnōscit | ★ **agnōvit** | 9 |
-| ēmittō, ēmittere, ēmīsī | 던지다, 내보내다 | ēmittit | ★ **ēmīsit** | 9 |
-| ostendō, ostendere, ostendī | 보여 주다 | ostendit | ★ **ostendit** | 9 |
-| prōcēdō, prōcēdere, prōcessī | 나아가다 | prōcēdit | ★ **prōcessit** | 9 |
-| trādō, trādere, trādidī | 건네주다 | trādit | ★ **trādidit** | 9 |
-| legō, legere, lēgī | 읽다 | legit | ★ **lēgit** | 11 |
-| crēdō, crēdere, crēdidī (+여격) | \~을 믿다, 신뢰하다 | crēdit | ★ **crēdidit** | 11 |
-| prōmittō, prōmittere, prōmīsī | 약속하다 | prōmittit | ★ **prōmīsit** | 11 |
-| mittō, mittere, mīsī | 보내다 | mittit | ★ **mīsit** | 12 |
-| āmittō, āmittere, āmīsī | 잃다 | āmittit | ★ **āmīsit** | 12 |
+| intellegō, intellegere, intellēxī | 이해하다 | intellegit | ★ **intellēxit** | **7** |
+| surgō, surgere, surrēxī | 일어나다 | surgit | ★ **surrēxit** | **7** |
+| cōnsūmō, cōnsūmere, cōnsūmpsī | 먹다, 먹어 치우다 | cōnsūmit | ★ **cōnsūmpsit** | **8** |
+| dūcō, dūcere, dūxī | 이끌다, 데려가다 | dūcit | ★ **dūxit** | **8** |
+| agnōscō, agnōscere, agnōvī | 알아차리다 | agnōscit | ★ **agnōvit** | **9** |
+| ēmittō, ēmittere, ēmīsī | 던지다, 내보내다 | ēmittit | ★ **ēmīsit** | **9** |
+| ostendō, ostendere, ostendī | 보여 주다 | ostendit | ★ **ostendit** | **9** |
+| prōcēdō, prōcēdere, prōcessī | 나아가다 | prōcēdit | ★ **prōcessit** | **9** |
+| trādō, trādere, trādidī | 건네주다, 넘겨주다 | trādit | ★ **trādidit** | **9** |
+| legō, legere, lēgī | 읽다 | legit | ★ **lēgit** | **11** |
+| crēdō, crēdere, crēdidī (+여격) | \~를 믿다, 신뢰하다 | crēdit | ★ **crēdidit** | **11** |
+| prōmittō, prōmittere, prōmīsī | 약속하다 | prōmittit | ★ **prōmīsit** | **11** |
+| mittō, mittere, mīsī | 보내다 | mittit | ★ **mīsit** | **12** |
+| āmittō, āmittere, āmīsī | 잃다, 잃어버리다 | āmittit | ★ **āmīsit** | **12** |
 
 ### 3활용 -io (7개)
 
 | 사전형 | 뜻 | 현재 3단 | 완료 3단 | Stage |
 | --- | --- | --- | --- | :---: |
-| cōnspiciō, cōnspicere, cōnspexī | 발견하다, 알아채다 | cōnspicit | ★ **cōnspexit** | 7 |
-| faciō, facere, fēcī | 만들다, 하다 | facit | ★ **fēcit** | 7 |
-| cupiō, cupere, cupīvī | 원하다 | cupit | cupīvit | 9 |
-| īnspiciō, īnspicere, īnspexī | 살펴보다 | īnspicit | ★ **īnspexit** | 9 |
-| accipiō, accipere, accēpī | 받다, 받아들이다 | accipit | ★ **accēpit** | 10 |
-| capiō, capere, cēpī | 잡다, 사로잡다 | capit | ★ **cēpit** | 10 |
-| fugiō, fugere, fūgī | 달아나다 | fugit | ★ **fūgit** | 12 |
+| cōnspiciō, cōnspicere, cōnspexī | 발견하다, 알아채다 | cōnspicit | ★ **cōnspexit** | **7** |
+| faciō, facere, fēcī | 만들다, 하다 | facit | ★ **fēcit** | **7** |
+| cupiō, cupere, cupīvī | 원하다, 바라다 | cupit | cupīvit | **9** |
+| īnspiciō, īnspicere, īnspexī | 살펴보다, 조사하다 | īnspicit | ★ **īnspexit** | **9** |
+| accipiō, accipere, accēpī | 받다 | accipit | ★ **accēpit** | **10** |
+| capiō, capere, cēpī | 붙잡다, 취하다 | capit | ★ **cēpit** | **10** |
+| fugiō, fugere, fūgī | 달아나다, 도망치다 | fugit | ★ **fūgit** | **12** |
 
 ### 4활용 (8개)
 
@@ -215,11 +216,11 @@
 | dormiō, dormīre, dormīvī | 자다 | dormit | dormīvit | 2 |
 | audiō, audīre, audīvī | 듣다 | audit | audīvit | 5 |
 | veniō, venīre, vēnī | 오다 | venit | ★ **vēnit** | 5 |
-| reveniō, revenīre, revēnī | 돌아오다 | revenit | ★ **revēnit** | 9 |
-| inveniō, invenīre, invēnī | 찾다, 발견하다 | invenit | ★ **invēnit** | 10 |
-| conveniō, convenīre, convēnī | 모이다 | convenit | ★ **convēnit** | 11 |
-| custōdiō, custōdīre, custōdīvī | 지키다 | custōdit | custōdīvit | 12 |
-| sentiō, sentīre, sēnsī | 느끼다 | sentit | ★ **sēnsit** | 12 |
+| reveniō, revenīre, revēnī | 돌아오다 | revenit | ★ **revēnit** | **9** |
+| inveniō, invenīre, invēnī | 발견하다, 찾아내다 | invenit | ★ **invēnit** | **10** |
+| conveniō, convenīre, convēnī | 모이다 | convenit | ★ **convēnit** | **11** |
+| custōdiō, custōdīre, custōdīvī | 지키다, 보호하다 | custōdit | custōdīvit | **12** |
+| sentiō, sentīre, sēnsī | 느끼다, 감지하다 | sentit | ★ **sēnsit** | **12** |
 
 ### 불규칙 (10개)
 
@@ -230,11 +231,11 @@
 | inquit | 말하다 | inquit | ★ **inquit** | 4 |
 | adsum, adesse, adfuī | 있다, 참석하다 | adest | ★ **adfuit** | 5 |
 | absum, abesse, āfuī | 자리에 없다, 떨어져 있다 | abest | ★ **āfuit** | 6 |
-| dō, dare, dedī | 주다 | dat | ★ **dedit** | 9 |
-| ferō, ferre, tulī | 가져오다, 나르다 | fert | ★ **tulit** | 9 |
-| offerō, offerre, obtulī | 제공하다, 권하다 | offert | ★ **obtulit** | 9 |
-| abeō, abīre, abiī | 떠나다, 가 버리다 | abit | ★ **abiit** | 10 |
-| eō, īre, iī | 가다 | it | ★ **iit** | 11 |
+| dō, dare, dedī | 주다 | dat | ★ **dedit** | **9** |
+| ferō, ferre, tulī | 가져오다, 나르다 | fert | ★ **tulit** | **9** |
+| offerō, offerre, obtulī | 제공하다 | offert | ★ **obtulit** | **9** |
+| abeō, abīre, abiī | 떠나다 | abit | ★ **abiit** | **10** |
+| eō, īre, iī | 가다 | it | ★ **iit** | **11** |
 
 ---
 
@@ -252,32 +253,32 @@
 | fortis, forte | 용감한, 강한 | 6 |
 | parvus, parva, parvum | 작은 | 6 |
 | tuus, tua, tuum | 너의 | 6 |
-| mortuus, -a, -um | 죽은 | 7 |
-| ingēns, ingentis | 거대한 | 7 |
-| omnis, omne | 모든 · 복수 omnēs = 모두 | 7 |
-| ferōx, ferōcis | 사나운 | 8 |
-| ignāvus, -a, -um | 겁 많은; 게으른 | 8 |
-| tōtus, -a, -um | 전체의 | 8 |
-| medius, -a, -um | 가운데의 | 9 |
-| pulcher, pulchra, pulchrum | 아름다운 | 9 |
-| callidus, -a, -um | 영리한, 재치 있는 | 10 |
-| contentus, -a, -um | 만족한 | 10 |
-| sōlus, -a, -um | 혼자인; 외로운 | 10 |
-| suus, -a, -um | 자기 자신의 | 10 |
-| prīmus, -a, -um | 첫째의, 첫 번째 | 11 |
-| sollicitus, -a, -um | 걱정하는, 불안한 | 11 |
-| stultus, -a, -um | 어리석은 (비교급 stultior, 최상급 stultissimus) | 11 |
-| līberālis, līberāle | 너그러운, 후한 (최상급 līberālissimus) | 11 |
-| noster, nostra, nostrum | 우리의 | 11 |
-| bonus, -a, -um | 좋은, 훌륭한 (비교급 **melior**, 최상급 **optimus**) | 12 |
-| mīrābilis, mīrābile | 기이한, 놀라운 | 12 |
-| ūnus, ūna, ūnum | 하나의 | 12 |
-| duo, duae, duo | 둘의 | 12 |
-| trēs, tria | 셋의 | 12 |
+| mortuus, -a, -um | 죽은 | **7** |
+| ingēns, ingentis | 거대한 | **7** |
+| omnis, omne | 모든, 온 · 복수 omnēs = 모두 | **7** |
+| ferōx, ferōcis | 사나운 | **8** |
+| ignāvus, -a, -um | 겁이 많은, 비겁한; 게으른 | **8** |
+| tōtus, -a, -um | 전체의 | **8** |
+| medius, -a, -um | 가운데의 | **9** |
+| pulcher, pulchra, pulchrum | 아름다운 | **9** |
+| callidus, -a, -um | 영리한, 똑똑한 | **10** |
+| contentus, -a, -um | 만족한 | **10** |
+| sōlus, -a, -um | 홀로 있는; 외로운 | **10** |
+| suus, -a, -um | 자기 자신의 | **10** |
+| prīmus, -a, -um | 첫째의, 첫 번째의 | **11** |
+| sollicitus, -a, -um | 걱정하는, 불안한 | **11** |
+| stultus, -a, -um | 어리석은 | **11** |
+| līberālis, līberāle | 관대한, 후한 | **11** |
+| noster, nostra, nostrum | 우리의 | **11** |
+| bonus, -a, -um | 좋은, 훌륭한 | **12** |
+| mīrābilis, mīrābile | 기이한, 놀라운 | **12** |
+| ūnus, ūna, ūnum | 하나 | **12** |
+| duo, duae, duo | 둘 | **12** |
+| trēs, tria | 셋 | **12** |
 
 ---
 
-## 4. 기타 (58개)
+## 4. 기타 (57개)
 
 ### 전치사 (8개)
 
@@ -287,10 +288,10 @@
 | ad | \~로, \~을 향하여 | 전치사 (+대격) | 3 |
 | ē, ex | \~로부터, \~에서부터 | 전치사 (+탈격) | 4 |
 | per | \~을 통하여, \~을 따라 | 전치사 (+대격) | 6 |
-| cum | \~와 함께 | 전치사 (+탈격) | 7 |
-| prope | \~가까이에 | 전치사 (+대격) | 7 |
-| post | \~뒤에, \~후에 | 전치사 (+대격) | 9 |
-| dē | \~에서 아래로; \~에 대해 | 전치사 (+탈격) | 11 |
+| cum | \~와 함께 (+ 탈격) | 전치사 (+탈격) | **7** |
+| prope | \~ 가까이 (+ 대격) | 전치사 (+대격) | **7** |
+| post | \~ 뒤에, \~ 후에 (+ 대격) | 전치사 (+대격) | **9** |
+| dē | \~에 관하여, \~에서 아래로 (+ 탈격) | 전치사 (+탈격) | **11** |
 
 ### 접속사 (6개)
 
@@ -300,8 +301,8 @@
 | sed | 그러나, 하지만 | 접속사 | 4 |
 | postquam | \~한 뒤에, \~하자마자 | 접속사 | 6 |
 | quod | \~때문에, 왜냐하면 | 접속사 | 6 |
-| tamen | 그러나 | 접속사·부사 | 7 |
-| quam | \~보다; 얼마나 | 접속사·부사 | 10 |
+| tamen | 그러나, 그럼에도 | 접속사·부사 | **7** |
+| quam | \~보다; 얼마나(how) | 접속사·부사 | **10** |
 
 ### 의문사 (3개)
 
@@ -317,12 +318,12 @@
 | --- | --- | --- | :---: |
 | ego | 나 | 인칭대명사 | 4 |
 | tū | 너 | 인칭대명사 | 4 |
-| nihil | 아무것도 \~않다 | 대명사 | 7 |
-| eum | 그를 | 대명사 | 8 |
-| hic (haec, hoc) | 이 | 지시사 | 8 |
-| ille | 저, 그 | 지시사 | 9 |
-| nōs (여격 nōbīs) | 우리 | 인칭대명사 | 10 |
-| vōs (여격 vōbīs) | 너희 | 인칭대명사 | 10 |
+| nihil | 아무것도 \~ 않다 | 대명사 | **7** |
+| eum | 그를 (is, ea, id의 남성 대격) | 대명사 | **8** |
+| hic (haec, hoc) | 이, 이것 | 지시사 | **8** |
+| ille | 저, 저것; 그 (사람) | 지시사 | **9** |
+| nōs (여격 nōbīs) | 우리 | 인칭대명사 | **10** |
+| vōs (여격 vōbīs) | 너희 | 인칭대명사 | **10** |
 
 ### 부사 (28개)
 
@@ -337,32 +338,31 @@
 | ōlim | 옛날에, 한때 | 부사 | 6 |
 | subitō | 갑자기 | 부사 | 6 |
 | tum | 그때, 그러고 나서 | 부사 | 6 |
-| herī | 어제 | 부사 | 7 |
-| tacitē | 조용히 | 부사 | 7 |
-| valdē | 매우, 몹시 | 부사 | 7 |
-| facile | 쉽게 | 부사 | 8 |
-| saepe | 자주 | 부사 | 8 |
-| statim | 즉시, 곧바로 | 부사 | 8 |
-| celeriter | 빨리 | 부사 | 9 |
-| iterum | 다시 | 부사 | 9 |
-| mox | 곧 | 부사 | 9 |
-| semper | 항상, 언제나 | 부사 | 10 |
-| vehementer | 힘차게, 열렬히 | 부사 | 10 |
-| igitur | 그래서, 따라서 | 부사 | 11 |
-| nunc | 지금 | 부사 | 11 |
-| tandem | 마침내 | 부사 | 12 |
-| paene | 거의 | 부사 | 12 |
-| fortiter | 용감하게 | 부사 | 12 |
-| optimē | 아주 잘 | 부사 | 12 |
-| frūstrā | 헛되이 | 부사 | 12 |
-| iam | 이제, 벌써 | 부사 | 12 |
+| herī | 어제 | 부사 | **7** |
+| tacitē | 조용히 | 부사 | **7** |
+| valdē | 매우, 몹시 | 부사 | **7** |
+| facile | 쉽게 | 부사 | **8** |
+| saepe | 자주, 흔히 | 부사 | **8** |
+| statim | 즉시, 곧바로 | 부사 | **8** |
+| celeriter | 빨리, 신속하게 | 부사 | **9** |
+| iterum | 다시, 또 | 부사 | **9** |
+| mox | 곧, 머지않아 | 부사 | **9** |
+| semper | 언제나, 항상 | 부사 | **10** |
+| vehementer | 큰 소리로; 격렬하게 | 부사 | **10** |
+| igitur | 그러므로, 그래서 | 부사 | **11** |
+| nunc | 지금, 이제 | 부사 | **11** |
+| tandem | 마침내, 드디어 | 부사 | **12** |
+| paene | 거의, 하마터면 | 부사 | **12** |
+| fortiter | 용감하게 | 부사 | **12** |
+| optimē | 아주 잘, 훌륭하게 | 부사 | **12** |
+| frūstrā | 헛되이, 소용없이 | 부사 | **12** |
+| iam | 이제, 이미 | 부사 | **12** |
 
-### 감탄사·인사말 (5개)
+### 감탄사·인사말 (4개)
 
 | 단어 | 뜻 | 종류 | Stage |
 | --- | --- | --- | :---: |
 | salvē! | 안녕! | 인사말 (salveō의 명령형) | 3 |
 | ecce! | 보라!, 자! | 감탄사 | 4 |
 | ēheu! | 아!, 아이고! | 감탄사 | 4 |
-| valē | 잘 가, 잘 있어 (작별) | 인사말 | 11 |
-| minimē! | 절대 아니다! 천만에! | 감탄사 | 11 |
+| minimē! | 전혀 아니다! | 감탄사 | **11** |
