@@ -1,6 +1,6 @@
-# 어휘 연상법: 명사 63 · 동사 95 (Stage 1–12)
+# 어휘 연상법: 명사 63 · 동사 95 · 형용사 32 · 기타 57 (Stage 1–12)
 
-> **기말 범위는 Stage 7–12 단어(137)만**이다. Stage는 [어휘 암기장](어휘%20암기장%20Stage%201-12.md)에서 확인.
+> **기말 범위는 Stage 7–12 단어(137)만**이다. 그중 먼저 볼 것은 [핵심 단어 Stage 7-12](핵심%20단어%20Stage%207-12.md). Stage는 [어휘 암기장](어휘%20암기장%20Stage%201-12.md)에서 확인.
 
 > 단어 목록과 Stage는 [어휘 암기장](어휘%20암기장%20Stage%201-12.md)을 따른다. 이 파일은 **뜻을 떠올리는 고리**만 모았다.
 > 🔗 = 영어 파생어(실제 어원). 🔸 = 영어 연결이 약해서 만든 한국어 말장난, 이미지, 다른 라틴어 단어와의 연결.
@@ -256,6 +256,29 @@
 | abeō, **abiī** | 떠나다 | 🔸 ab(떨어져) + eō(가다) → absent의 ab |
 | eō, **iī** | 가다 | 🔗 trans**it**, exit의 -it = '간다' |
 
+### 본문 빈출 동사 (checklist 밖, Stage 7–12 지문에 3번 이상) · 알아보기용
+
+| 라틴어 | 뜻 | 연상 |
+| --- | --- | --- |
+| dīcō, **dīxī** | 말하다 | 🔗 **dict**ionary, dictate, predict. ★ c + s → x (dūcō → dūxī와 같은 꼴) |
+| discēdō, **discessī** | 떠나다 | 🔗 dis(떨어져) + cēdō(가다). ★ prōcēdō → prōcessī와 같은 꼴 |
+| explicō | 설명하다 | 🔗 **explicate**, explicit(펼쳐 보인 = 분명한) |
+| dēspērō | 절망하다 | 🔗 **despair**, desperate |
+| celebrō | 축하하다, 기념하다 | 🔗 **celebrate** |
+| dēlectō | 기쁘게 하다 | 🔗 **delight**, delectable |
+| dēleō, dēlēvī | 파괴하다 | 🔗 **delete**. 2활용인데 완료 -ēvī (compleō → complēvī처럼) |
+| tremō, tremuī | 떨다, 흔들리다 | 🔗 **tremble**, tremor(진동) |
+| cēnō | 저녁을 먹다 | 명사 cēna(저녁 식사)의 동사 |
+| dēpōnō, **dēposuī** | 내려놓다, 벗다 | 🔗 **deposit**: 완료 어간 posu-가 영어 posit에 남아 있다 |
+| appāreō | 나타나다 | 🔗 **appear**, apparent |
+| ululō | 울부짖다 | 🔗 ululate. 🔸 늑대 울음 "울룰루" |
+| trahō, **trāxī** | 끌다 | 🔗 **tract**or, attract: 완료 trāx- = tract. h + s → x |
+| ruō | 돌진하다 | 🔗 **ruin**(와르르 덮쳐 무너짐) |
+| sonō, **sonuī** | 소리가 나다 | 🔗 **sound**, sonic, sonar |
+| interficiō, **interfēcī** | 죽이다 | inter + faciō → 완료도 faciō처럼 -fēcī |
+| gerō, **gessī** | (옷을) 입다 | 🔗 **gesture**(몸에 지니고 하는 것) |
+| incidō, incidī | 떨어지다, 덮치다 | 🔗 **incident**(갑자기 떨어진 일). in + cadō(떨어지다) |
+
 ---
 
 ## 3. 헷갈리는 철자 쌍 ⚠
@@ -272,3 +295,134 @@
 | **spectō**(보다) / **exspectō**(기다리다) / **circumspectō**(둘러보다) | spectator / expect / circumspect |
 | **contendō**(서두르다) / **ostendō**(보여 주다) | contend / ostentatious |
 | **cōnspiciō**(발견하다) / **īnspiciō**(살펴보다) | conspicuous / inspect |
+
+---
+
+## 4. 형용사 (32개)
+
+### 4.1 checklist 7–12 (22개)
+
+| 형용사 | 뜻 | 연상 |
+| --- | --- | --- |
+| mortuus, -a, -um | 죽은 | 🔗 **mort**al, mortuary(영안실) |
+| ignāvus, -a, -um | 겁이 많은, 비겁한; 게으른 | in(아님) + gnāvus(부지런한) |
+| tōtus, -a, -um | 전체의 | 🔗 **total** |
+| medius, -a, -um | 가운데의 | 🔗 **medium**, Mediterranean(땅 가운데의 바다) |
+| callidus, -a, -um | 영리한, 똑똑한 | 🔸 "**칼**같이 날카로운 머리". callidior quam … |
+| contentus, -a, -um | 만족한 | 🔗 **content**(만족한) |
+| sōlus, -a, -um | 홀로 있는; 외로운 | 🔗 **solo**, solitary. ⚠ suus(자기의) |
+| suus, -a, -um | 자기 자신의 | meus · tuus · **suus** 세트 |
+| prīmus, -a, -um | 첫째의 | 🔗 **prime**, primary |
+| sollicitus, -a, -um | 걱정하는, 불안한 | 🔗 **solicitous**(염려하는) |
+| stultus, -a, -um | 어리석은 | 🔗 **stult**ify. 최상급 stultissimus |
+| bonus, -a, -um | 좋은, 훌륭한 | 🔗 **bonus**. melior(🔗 a**melior**ate) · optimus(🔗 **optim**al) |
+| ūnus, ūna, ūnum | 하나 | 🔗 **un**it, unique |
+| duo, duae, duo | 둘 | 🔗 **duo**, dual |
+| pulcher, pulchra, pulchrum | 아름다운 | 🔗 **pulchritude**(아름다움). liber처럼 e 탈락, 최상급 pulcherrimus |
+| noster, nostra, nostrum | 우리의 | nōs(우리) → noster. 프랑스어 notre. e 탈락 |
+| ingēns, ingentis | 거대한 | 🔸 "**잉**? 엄청 크다!" 대격 ingentem |
+| omnis, omne | 모든, 온 | 🔗 **omni**bus(모두를 위한 차 → bus), omnipotent |
+| ferōx, ferōcis | 사나운 | 🔗 **feroc**ious. 최상급 ferōcissimus |
+| līberālis, līberāle | 관대한, 후한 | 🔗 **liberal**. ⚠ liber(책), lībertus(해방 노예) |
+| mīrābilis, mīrābile | 기이한, 놀라운 | 🔗 **mir**acle, ad**mirable** |
+| trēs, tria | 셋 | 🔗 **tri**o. three와 같은 뿌리 |
+
+### 4.2 checklist 1–6 (10개)
+
+| 형용사 | 뜻 | 연상 |
+| --- | --- | --- |
+| meus / tuus | 나의 / 너의 | 프랑스어 mon / ton. suus, noster와 세트 |
+| multus | 많은 | 🔗 **multi**-. 최상급 plūrimus |
+| perterritus | 겁을 먹은 | 🔗 **terri**fy. erāmus perterritī |
+| īrātus | 화난 | 🔗 **irate** |
+| laetus | 기쁜, 행복한 | 🔗 영어 이름 **Laet**itia(기쁨) |
+| magnus | 큰 | 🔗 **magn**ify. maior(🔗 **major**) · maximus(🔗 **maxim**um) |
+| parvus | 작은 | 🔗 **parvo**virus(아주 작은 바이러스). minor · minimus |
+| optimus | 최고의 | 🔗 **optim**al. bonus의 최상급 |
+| fortis, forte | 용감한, 강한 | 🔗 **fort**itude, fort(요새). 부사 fortiter |
+
+---
+
+## 5. 기타 단어 (57개)
+
+`횟수` = Stage 7–12 지문 29개에 나온 횟수 [Explorer].
+
+### 5.1 checklist 7–12 (32개)
+
+| 종류 | 단어 | 뜻 | 연상 |
+| --- | --- | --- | --- |
+| 전치사 | cum + 탈격 | \~와 함께 | 🔗 **com**-(함께): companion. mēcum 나와 함께 |
+| 전치사 | dē + 탈격 | \~에 관하여; \~에서 아래로 | 🔗 **de**scend(내려가다) |
+| 전치사 | prope + 대격 | \~ 가까이 | 🔗 **prop**inquity(가까움) |
+| 전치사 | post + 대격 | \~ 뒤에, \~ 후에 | 🔗 **post**war, P.S.(post scriptum). ⚠ postquam은 접속사 |
+| 대명사 | nihil | 아무것도 \~ 않다 | 🔗 **nil**, nihilism |
+| 대명사 | eum (is, ea, id) | 그를 | 🔗 프로이트의 **id**(그것) |
+| 지시사 | hic, haec, hoc | 이, 이것 | 🔸 "**히**익, 이거!" h-로 시작하면 "이" |
+| 지시사 | ille, illa, illud | 저, 저것; 그 | 스페인어 **el**, 프랑스어 **il**이 ille에서 나왔다 |
+| 대명사 | nōs / vōs | 우리 / 너희 | 프랑스어 **nous / vous**. 여격 nōbīs / vōbīs |
+| 접속사 | tamen | 그러나, 그럼에도 | 🔸 "**다만**". 보통 문장 둘째 자리 |
+| 접속사 | igitur | 그러므로, 그래서 | 🔸 "**이거**(igi) 때문에 → 그러므로" |
+| 접속사 | quam | \~보다; 얼마나 | 비교급 + quam · quam celerrimē 가능한 한 빨리 |
+| 때 | herī | 어제 | 🔸 "어제 **헤어**졌지" |
+| 때 | saepe | 자주, 흔히 | 🔸 "**새 페**이지를 자주 넘긴다" |
+| 때 | statim | 즉시 | 🔗 병원 용어 **STAT**(즉시!) |
+| 때 | mox | 곧 | 🔸 짧게 "**목스**!" → 곧 온다 |
+| 때 | iterum | 다시, 또 | 🔗 **iter**ate(반복하다) |
+| 때 | semper | 언제나, 항상 | 🔗 **Semper** Fidelis(미 해병대 표어 "항상 충실") |
+| 때 | nunc | 지금, 이제 | 🔸 "**눈 크**게 뜨고 지금 봐" |
+| 때 | tandem | 마침내, 드디어 | 🔸 2인용 자전거 **tandem**이 마침내 도착 |
+| 때 | iam | 이제, 이미 | 🔸 "**I am** already here" |
+| 정도 | paene | 거의, 하마터면 | 🔗 **pen**insula(거의 섬 = 반도) |
+| 정도 | valdē | 매우, 몹시 | 🔸 "**발 데**일 만큼 매우 뜨겁다" |
+| 방법 | tacitē | 조용히 | 🔗 **tacit**. 동사 taceō |
+| 방법 | facile | 쉽게 | 🔗 **facile**(손쉬운), facility |
+| 방법 | celeriter | 빨리 | 🔗 ac**celer**ate(가속하다) |
+| 방법 | vehementer | 큰 소리로; 격렬하게 | 🔗 **vehement**(격렬한) |
+| 방법 | fortiter | 용감하게 | 🔗 **fort**itude. 형용사 fortis |
+| 방법 | optimē | 아주 잘 | 🔗 **optim**al. optimus의 부사 |
+| 방법 | frūstrā | 헛되이 | 🔗 **frustr**ate(좌절시키다) |
+| 감탄 | minimē! | 전혀 아니다! | 🔗 **minim**um: 최소한으로 → 전혀 |
+
+### 5.2 checklist 1–6 (25개)
+
+| 종류 | 단어 | 뜻 | 횟수 | 연상 |
+| --- | --- | --- | ---: | --- |
+| 접속사 | et | 그리고 | 124 | 🔗 **et** cetera. & 기호는 et를 붙여 쓴 모양 |
+| 접속사 | quod | \~ 때문에 | 54 | 🔸 "**코드**(quod) 때문에 에러가 났다" |
+| 접속사 | postquam | \~한 뒤에 | 46 | post + quam. 뒤에 문장이 온다 |
+| 접속사 | sed | 그러나 | 30 | 🔸 "**sad**하지만". 문장 맨 앞 (tamen은 둘째 자리) |
+| 전치사 | ad + 대격 | \~로, \~을 향해 | 73 | 🔗 **ad**mit, **ad**here의 ad- |
+| 전치사 | in + 탈격 | \~에서 | 71 | 🔗 **in**. + 대격이면 "\~ 안으로" (Stage 11–12, 횟수는 둘을 합침) |
+| 전치사 | ē, ex + 탈격 | \~에서, \~ 밖으로 | 21 | 🔗 **ex**it |
+| 전치사 | per + 대격 | \~을 따라, 지나 | 20 | 🔗 **per**meate(스며들다) |
+| 의문 | ubi | 어디에?; \~하는 곳 | 23 | 🔗 **ubi**quitous(어디에나 있는) |
+| 의문 | quis? quid? | 누구? 무엇? | 18 | 🔗 **quid** pro quo |
+| 의문 | cūr? | 왜? | 16 | 🔸 "**큐어**(cure)는 왜 안 되지?" |
+| 부사 | nōn | \~ 않다 | 52 | 🔗 **non**- |
+| 부사 | tum | 그때, 그러고 나서 | 27 | 🔸 "**텀**(term)을 두고 그다음에" |
+| 부사 | subitō | 갑자기 | 16 | 🔗 **sudden**의 뿌리 |
+| 부사 | quoque | \~도, 또한 | 15 | 꾸미는 말 **바로 뒤**: ego quoque 나도 |
+| 부사 | hodiē | 오늘 | 5 | hoc + diē(이 날에) |
+| 부사 | ōlim | 옛날에, 한때 | 5 | 🔸 "**올림**픽은 옛날에 시작됐다" |
+| 부사 | ferōciter | 사납게 | 4 | 형용사 ferōx의 부사 |
+| 부사 | intentē | 주의 깊게 | 3 | 🔗 **intent**(집중한) |
+| 부사 | satis | 충분히 | 0 | 🔗 **satis**fy |
+| 대명사 | ego (mē, mihi) | 나 | 81 | 🔗 **ego**. mē = 영어 me |
+| 대명사 | tū (tē, tibi) | 너 | 53 | 프랑스어 tu, te |
+| 감탄 | ecce! | 보라! | 15 | 🔸 "**엑**! **체**크해 봐!" |
+| 감탄 | ēheu! | 아이고! | 11 | 탄식 소리 |
+| 인사 | salvē! | 안녕! (만날 때) | 2 | 🔗 **salv**ation과 같은 뿌리. ↔ valē(헤어질 때) |
+
+### 5.3 checklist 밖 (알아보기용)
+
+| 단어 | 뜻 | 횟수 | 연상 |
+| --- | --- | ---: | --- |
+| haec · hanc · hunc · hoc | hic의 다른 형태 | 17 | hunc ānulum 이 반지를 |
+| hercle! | 세상에! 맙소사! | 4 | 🔗 **Hercules**에게 맹세코 |
+| euge! | 만세! 좋아! | 3 | 🔗 **eu**-(좋은): euphoria |
+| ibi | 거기에 | 3 | ubi(어디) ↔ **ibi**(거기) |
+| ubīque | 어디에나 | 3 | 🔗 **ubiqu**itous |
+| fortasse | 아마도 | 3 | 🔗 **fort**une(운)과 같은 뿌리 |
+| māne | 아침에 | 3 | 🔸 "아침**마네**" |
+| dīligenter | 부지런히, 주의 깊게 | 3 | 🔗 **diligent** |
+| -ne | (의문문 표시) | – | 첫 단어 뒤에 붙는다: tūne, vōsne |
